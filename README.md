@@ -36,6 +36,8 @@ Since the ANTLR lab is browser-based, there is no need for any additional librar
   - Contains the lexer and parser rules (for each deliverable) that defines the rules for the given Python input code
 - *.svg
   - Contains an image of the parse tree (for each deliverable) from the provided input code at each deliverable
+- *.py
+  - Contains the given input code files to be processed by the parser
  
 ## How to Run the Parser
 
