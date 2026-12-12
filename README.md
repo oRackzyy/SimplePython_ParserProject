@@ -7,6 +7,8 @@ The purpose of this project is to show how a programming language parser recogni
 
 The parser itself only can perform lexical and syntactic analysis. It does not actually execute any of the Python code given.  
 
+Video Demo Link: https://youtu.be/a8j4Rp5-qdk?si=-SFfDUOUVs4u5Jbx
+
 ## Team Members
 - Braeden Penrod
 
